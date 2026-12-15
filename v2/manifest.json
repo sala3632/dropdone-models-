@@ -1,0 +1,35 @@
+{
+ "version": 2,
+ "files": {
+  "wasm": {
+   "file": "ort-wasm-simd-threaded.wasm",
+   "size": 11246032,
+   "sha256": "207d02be4591c156b0a98f024f3d58005b5b04c92274d759fb390338c63559ea",
+   "gz": [
+    "ort-wasm-simd-threaded.wasm.gz"
+   ],
+   "parts_sha256": [
+    "80f15e788b5716306ec47b249b34c3c376ac729836a67db01e635dd583026ab8"
+   ]
+  },
+  "spleeter": {
+   "file": "spleeter4_16k_fp16.onnx",
+   "size": 78706707,
+   "sha256": "0668c9bb965f4bbf112614663954518a3130f8da890ac41310c3786287b45e05",
+   "gz": [
+    "spleeter4_16k_fp16.onnx.gz.part00",
+    "spleeter4_16k_fp16.onnx.gz.part01",
+    "spleeter4_16k_fp16.onnx.gz.part02",
+    "spleeter4_16k_fp16.onnx.gz.part03"
+   ],
+   "parts_sha256": [
+    "24d95daedccb01eb42224a98097977feb082b1033ca18a51a82c2afe88d3aa34",
+    "62383c6beee9d51473c1e981ee904dea62f254c674171d23448407e5f25565c4",
+    "39627622a8ebfe85ffeec9e40ec7f42096da419a172204b7d614009e3a286d04",
+    "bd15325c8d57144d953483a19c597f2d627e28d6d52ec2f2453180ce2b4a4bf0"
+   ],
+   "input": "mag float32 [1,2,512,F] (|STFT| 4096/1024 periodic hann, first 1536 bins)",
+   "output": "est float32 [1,8,512,F] (vocals, drums, bass, other x L/R)"
+  }
+ }
+}
